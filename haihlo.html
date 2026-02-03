@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Documentation Page</title>
+
+<style>
+    /* Terminal Style */
+    body {
+        font-family: "Consolas", "Courier New", monospace;
+        background: #000000;
+        color: #0aff0a;
+        margin: 0;
+        line-height: 1.7;
+    }
+
+    header {
+        background: #001900;
+        padding: 30px 20px;
+        border-bottom: 2px solid #0aff0a;
+        text-align: center;
+        box-shadow: 0px 0px 12px #0aff0a;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.3rem;
+        text-shadow: 0px 0px 8px #0aff0a;
+    }
+
+    nav {
+        background: #000;
+        padding: 20px;
+        border-bottom: 1px solid #0aff0a;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    nav h2 {
+        margin: 0 0 10px 0;
+        font-size: 1.2rem;
+        color: #0aff0a;
+        text-shadow: 0px 0px 5px #0aff0a;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 6px 0;
+    }
+
+    nav a {
+        color: #00ff66;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-shadow: 0px 0px 10px #00ff66;
+    }
+
+    main {
+        max-width: 900px;
+        margin: 35px auto;
+        padding: 0 20px;
+    }
+
+    section {
+        padding: 20px;
+        margin-bottom: 25px;
+        border-left: 3px solid #0aff0a;
+        background: #000000;
+        box-shadow: 0px 0px 12px #003300;
+    }
+
+    section h2 {
+        margin-top: 0;
+        color: #00ff66;
+        text-shadow: 0px 0px 5px #0aff0a;
+    }
+
+    code, pre {
+        background: #001a00;
+        color: #0aff0a;
+        padding: 10px;
+        display: block;
+        border: 1px solid #003300;
+        border-radius: 6px;
+        box-shadow: 0px 0px 10px #003300 inset;
+        white-space: pre;
+        overflow-x: auto;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        background: #001900;
+        border-top: 2px solid #00ff66;
+        color: #00ff66;
+        margin-top: 30px;
+        text-shadow: 0px 0px 5px #00ff66;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>HTML Documentation</h1>
+ </header>
+
+<nav>
+    <h2>▶ Table of Contents</h2>
+    <ul>
+        <li><a href="#intro">1. Introduction</a></li>
+        <li><a href="#structure">2. HTML Structure</a></li>
+        <li><a href="#tags">3. Common Tags</a></li>
+        <li><a href="#links">4. Links</a></li>
+        <li><a href="#forms">5. Forms</a></li>
+        <li><a href="#media">6. Media</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="intro">
+    <h2>1. Introduction to HTML</h2>
+    <p>HTML is the standard language for creating web pages using structured elements called tags.</p>
+</section>
+
+<section id="structure">
+    <h2>2. Basic HTML Structure</h2>
+    <pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    Content goes here.
+&lt;/body&gt;
+&lt;/html&gt;
+    </code></pre>
+</section>
+
+<section id="tags">
+    <h2>3. Common HTML Tags</h2>
+    <ul>
+        <li>&lt;h1&gt; – Headings</li>
+        <li>&lt;p&gt; – Paragraphs</li>
+        <li>&lt;img&gt; – Images</li>
+        <li>&lt;ul&gt; – Unordered List</li>
+        <li>&lt;div&gt; – Container Block</li>
+    </ul>
+</section>
+
+<section id="links">
+    <h2>4. Links</h2>
+    <pre><code>
+&lt;a href="https://example.com"&gt;Visit Site&lt;/a&gt;
+    </code></pre>
+</section>
+
+<section id="forms">
+    <h2>5. Forms</h2>
+    <pre><code>
+&lt;form&gt;
+    &lt;input type="text" placeholder="Enter Name"&gt;
+    &lt;button&gt;Submit&lt;/button&gt;
+&lt;/form&gt;
+    </code></pre>
+</section>
+
+<section id="media">
+    <h2>6. Embedding Media</h2>
+    <pre><code>
+&lt;audio controls&gt;
+    &lt;source src="song.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+    </code></pre>
+</section>
+
+</main>
+
+<footer>
+    © 2025 HTML Documentationopopop Page | Created by Mahnoor
+</footer>
+
+</body>
+</html>
